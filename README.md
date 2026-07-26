@@ -1,9 +1,47 @@
-# Korge Hello World and Template
+# ☢️ S.T.A.L.K.E.R. Clicker Game
 
-This is a Hello World and Template for the KorGe game engine. Using gradle with kotlin-dsl.
-You can open this project in IntelliJ IDEA by opening the folder or the build.gradle.kts file.
+> *«Ну заходи, если чё...»*
 
-You can find this template at GitHub: <https://github.com/korlibs/korge-hello-world>
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![KorGE](https://img.shields.io/badge/Engine-KorGE-orange.svg)](https://korge.org/)
+[![Status](https://img.shields.io/badge/status-in%20development-yellow.svg)]()
 
+**StalkerClickerGame** — это атмосферный кликер по мотивам легендарной вселенной **S.T.A.L.K.E.R.**, разработанный на игровом движке **KorGE** (Kotlin Multiplatform). Погрузись в суровые реалии Чернобыльской Зоны Отчуждения: собирай хабар, находи редкие артефакты, нанимай сталкеров и прокачивай снаряжение, чтобы выжить на Свалке и пробиться к ЧАЭС.
 
-You can find the KorGE documentation here: <https://docs.korge.org/korge/>
+---
+
+## 🎮 Основные особенности
+
+* **Добыча хабара:** Кликай по экрану, чтобы собирать рубли, патроны и ресурсы для выживания.
+* **Артефакты Зоны:** Коллекционируй артефакты (*«Медуза»*, *«Выверт»*, *«Кровь камня»* и др.), которые дают пассивный бонус к доходу.
+* **Автоматизация рейдов:** Нанимай новичков, одиночек и ветеранов, отправляй их в рейды по опасным локациям (Кордон, Бар, Дикая территория).
+* **Снаряжение и апгрейды:** Улучшай комбинезоны (от куртки новичка до экзоскелета), оружие и схроны.
+* **Мультиплатформенность:** Благодаря Kotlin Multiplatform и KorGE игра способна работать на Desktop (JVM), в браузере (JS) и на мобильных устройствах.
+
+---
+
+## 🛠️ Стек технологий
+
+* **Язык программирования:** Kotlin
+* **Игровой движок:** [KorGE Game Engine](https://korge.org/)
+* **Система сборки:** Gradle
+
+---
+
+## 🚀 Быстрый старт
+
+### Требования
+* **JDK** (версии 17 или выше)
+* Git
+
+### Установка и запуск
+
+```bash
+# Клонируйте репозиторий
+git clone [https://github.com/maxos-void/StalkerClickerGame.git](https://github.com/maxos-void/StalkerClickerGame.git)
+
+# Перейдите в директорию проекта
+cd StalkerClickerGame
+
+# Запуск приложения на Desktop (JVM)
+./gradlew runJvm
